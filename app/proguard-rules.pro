@@ -1,0 +1,10 @@
+-keep class io.netty.** { *; }
+-keep class org.bouncycastle.** { *; }
+-dontwarn io.netty.**
+-dontwarn org.bouncycastle.**
+-dontwarn javax.naming.**
+-dontwarn sun.security.**
+-keep class com.proxydroid.** { *; }
+-keepattributes *Annotation*
+-keepattributes Signature
+-keepattributes EnclosingMethod
